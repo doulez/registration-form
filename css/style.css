@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+body{
+    font-family: 'Poppins';
+}
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 127px;
+}
+.container-left {
+}
+.nav {
+    margin-bottom: 102px;
+}
+.logo {
+    font-size: 20px;
+    line-height: 100%;
+    color: black;
+    font-weight: 700;
+    text-decoration: none;
+}
+.page {
+    padding-left: 84px;
+}
+.header {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 100%;
+    margin-bottom: 22px;
+}
+.description-title {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    padding-bottom: 12px;
+}
+.description-register {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    margin-bottom: 52px;
+}
+.link-register{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-decoration: none;
+    padding-left: 20px;
+    color: #0219c6;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+}
+.label{
+    padding-bottom: 15px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 100%;
+    color: #999999;
+}
+.input-email, .input-password{
+    display: flex;
+    column-gap: 10px;
+    padding-bottom: 7px;
+    border-bottom: 2px solid #000842;
+    margin-bottom: 50px;
+}
+.input-password{
+    margin-bottom: 95px;
+    border-bottom: 2px solid#999999;;
+}
+#email-field, #password-field{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #000842;
+    border: none;
+    outline: none;
+}
+input::placeholder {
+    color:#000842;
+}
+.btn {
+    width:429px;
+    height:53px;
+    background-color: #0C21C1;
+    font-size: 17px;
+    box-shadow: 0px 4px 26px 0px #00000040;
+    outline: none;
+    border:none;
+    border-radius: 32px;
+    color:white;
+}
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 84px;
+}
+.footer-text {
+    margin-top: 40px;;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #999999;
+}
+.footer-list {
+    display: flex;
+    align-items: center;
+    column-gap: 21px;
+    list-style: none;
+    margin-top: 31px;
+    margin-bottom: 102px;
+}
+.container-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #000842;
+    border-radius: 15px;
+    padding: 130px 88px;
+}
+.header-right {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    color:white;
+    margin-top: 90px;
+    margin-bottom: 22px;
+}
+.text-right {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 100%;
+    color: white;
+}
